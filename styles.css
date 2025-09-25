@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+
+}  
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(./img/fundo.jpg);
+    background-size: cover; 
+    background-position: center;
+}
+.container{
+    position: relative;
+    width: 420px;
+    padding: 40px;
+    background: transparent;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.container h1{
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+.input-box{
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+.input-box input{
+    width: 100%;
+    padding: 10px 30px;
+    background-color: none;
+    outline: none;
+    border-radius: 40px;
+    font-size: 16px;  
+    border-radius: 5px;
+}
+
+
+.input-box i{
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    color: #0099ff;
+}
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+}
+.remember-forgot label {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #fff;
+}
+.remember-forgot a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;     
+}
+.remember-forgot a {
+    text-decoration: none;
+    color: #fff;  
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+    color: #0099ff;  
+}
+
+
+.container button{
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+    background: #0099ff;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.container button:hover{
+    background: #009;
+}
+.container .register-link{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+}
+.container .register-link a{
+    text-decoration: underline;
+    color: #fff;
+}
+.container .register-link a:hover{
+    text-decoration: underline;
+    color: #0099ff;
+}
